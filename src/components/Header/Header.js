@@ -1,0 +1,10 @@
+import './Header.css';
+
+   export function Header({ version, subtitle }) {
+      return <header>
+        <h1 style={{ margin: 0 }}>MyApp <span className="badge">{version}</span></h1>
+        <div className="muted">{subtitle}</div>
+      </header>
+   };
+
+
